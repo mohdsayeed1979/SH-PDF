@@ -1,0 +1,88 @@
+name: sh_pdf
+description: "SH PDF - Professional cross-platform PDF and document utility application"
+publish_to: 'none'
+
+# Centralized version. See docs/CHANGELOG.md and AppInfo (lib/core/constants/app_info.dart).
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # --- State management ---
+  provider: ^6.1.2
+
+  # --- Routing ---
+  go_router: ^14.6.2
+
+  # --- PDF engine (pure Dart, works on Android / iOS / Web) ---
+  syncfusion_flutter_pdf: ^28.1.33          # merge, split, pages, watermark, encrypt/decrypt, compress, text extract
+  syncfusion_flutter_pdfviewer: ^28.1.33    # in-app PDF preview + thumbnails (web capable)
+  syncfusion_flutter_xlsio: ^28.1.33        # create .xlsx (PDF -> Excel)
+  pdf: ^3.11.1                              # build new PDFs (CV export, images -> PDF, numbering fallback)
+  printing: ^5.13.4                         # preview / share / print / raster (PDF -> images) on all platforms
+
+  # --- Files ---
+  file_picker: ^8.1.6
+  file_saver: ^0.2.14                       # save / download output on mobile + web
+  share_plus: ^10.1.4                       # OS share sheet for output files
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  cross_file: ^0.3.4+2
+  mime: ^2.0.0
+
+  # --- Images ---
+  image: ^4.3.0
+
+  # --- Word (.docx) generation for PDF -> Word ---
+  archive: ^3.6.1
+  xml: ^6.5.0
+
+  # --- Local persistence (settings, favorites, recent files, CV data) ---
+  shared_preferences: ^2.3.3
+
+  # --- Misc ---
+  package_info_plus: ^8.1.2
+  url_launcher: ^6.3.1
+  intl: ^0.20.2
+  collection: ^1.19.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+# App icon generation — run: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/images/sh_icon.png"
+  android: true
+  adaptive_icon_background: "#0A2472"
+  adaptive_icon_foreground: "assets/images/sh_icon_foreground.png"
+  min_sdk_android: 21
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/images/sh_icon.png"
+    background_color: "#0A2472"
+    theme_color: "#2F6BFF"
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/app_update.json
+    - test/fixtures/

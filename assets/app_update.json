@@ -1,0 +1,9 @@
+{
+  "_comment": "Local/default update config. In production, replace AssetUpdateConfigSource with a remote source (see docs/APP_UPDATE_SYSTEM.md). Bump latestVersion to test the update dialog; set minimumVersion above the installed version to test the mandatory-update screen.",
+  "latestVersion": "1.1.0",
+  "minimumVersion": "1.0.0",
+  "updateUrl": "https://shpdf.app/download",
+  "releaseNotes": [
+    "Local Office document conversions (Word/Excel/PowerPoint), app branding and web deployment"
+  ]
+}
